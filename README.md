@@ -2,15 +2,19 @@
 
 **A local Obsidian-style notes pane for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) web UI.** Point it at a folder of Markdown files, then read, edit, search and cite them next to the conversation — without opening Obsidian, without importing anything, and without your notes leaving the machine.
 
-![Select a passage in the preview and press Ask — the composed prompt carries the absolute path, the line range and the quoted text, and lands in the DSH composer](docs/assets/ask.gif)
-
-[![CI](https://github.com/revive123456/dsh-obsidian-notes/actions/workflows/ci.yml/badge.svg)](https://github.com/revive123456/dsh-obsidian-notes/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/revive123456/dsh-obsidian-notes/blob/main/LICENSE)
-![DSH 0.2.1+](https://img.shields.io/badge/DSH-0.2.1%2B-blueviolet)
-[![dshbase verified](https://dshbase.com/badges/dsh-obsidian-notes.svg)](https://dshbase.com/zh/plugins/dsh-obsidian-notes/)
-[![GitHub stars](https://img.shields.io/github/stars/revive123456/dsh-obsidian-notes?style=flat)](https://github.com/revive123456/dsh-obsidian-notes/stargazers)
+**中文：** 把本地 Obsidian 笔记库搬进 DSH 右侧栏；选中一段按 **Ask**，原文、路径和行号一起进对话。不用装 Obsidian，不上云。
 
 English | [中文](https://github.com/revive123456/dsh-obsidian-notes/blob/main/README.zh.md)
+
+**Install:** `dsh plugin --profile web add dsh-obsidian-notes` — restart the DSH host afterwards. [Requirements and other install paths ↓](#install)
+
+![Ask handoff — the selection goes into the composer with its path and line range](docs/assets/ask.gif)
+
+[![CI](https://github.com/revive123456/dsh-obsidian-notes/actions/workflows/ci.yml/badge.svg)](https://github.com/revive123456/dsh-obsidian-notes/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/dsh-obsidian-notes.svg)](https://www.npmjs.com/package/dsh-obsidian-notes)
+![DSH 0.2.1+](https://img.shields.io/badge/DSH-0.2.1%2B-blueviolet)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/revive123456/dsh-obsidian-notes/blob/main/LICENSE)
+[![dshbase verified](https://dshbase.com/badges/dsh-obsidian-notes.svg)](https://dshbase.com/zh/plugins/dsh-obsidian-notes/)
 
 ---
 
@@ -59,16 +63,15 @@ falls back to walking the vault with the old tree/note endpoints — no restart
 and no "version mismatch" dialog. Restart the host when you want the faster
 host-side route.
 
-### 1. Desktop app (after the npm release)
+### 1. Desktop app
 
 1. Open **Settings → Plugins**.
 2. Search for **`dsh-obsidian-notes`** and install it.
 3. Restart DeepSeek Harness.
 
-> This path requires the package to be published on npm.
-> If search shows nothing, use one of the two paths below.
+> The plugin is published on npm. If search shows nothing, use one of the two paths below.
 
-### 2. CLI (after the npm release)
+### 2. CLI
 
 ```bash
 npm i -g pnpm                                   # `dsh plugin` forwards to pnpm
@@ -77,7 +80,7 @@ dsh plugin --profile web add dsh-obsidian-notes
 dsh web
 ```
 
-### 3. From source (works before the npm release)
+### 3. From source
 
 ```bash
 git clone https://github.com/revive123456/dsh-obsidian-notes.git

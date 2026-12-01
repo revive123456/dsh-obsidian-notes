@@ -2,15 +2,17 @@
 
 **DeepSeek Harness Web 的本地 Obsidian 风格笔记面板。** 指向一个 Markdown 文件夹，就能在对话旁边浏览、编辑、搜索、引用笔记 —— 不用装 Obsidian、不用导入，笔记也不会离开这台机器。
 
-![在预览里选中一段、点 Ask —— 提示词带着绝对路径、行号区间和原文落进 DSH 输入框](docs/assets/ask.gif)
+[English](https://github.com/revive123456/dsh-obsidian-notes/blob/main/README.md) | 中文
+
+**安装：** `dsh plugin --profile web add dsh-obsidian-notes`，装完重启 DSH host。[前置要求和其他安装方式 ↓](#安装)
+
+![Ask：选中一段，原文、路径和行号一起进输入框](docs/assets/ask.gif)
 
 [![CI](https://github.com/revive123456/dsh-obsidian-notes/actions/workflows/ci.yml/badge.svg)](https://github.com/revive123456/dsh-obsidian-notes/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/revive123456/dsh-obsidian-notes/blob/main/LICENSE)
+[![npm](https://img.shields.io/npm/v/dsh-obsidian-notes.svg)](https://www.npmjs.com/package/dsh-obsidian-notes)
 ![DSH 0.2.1+](https://img.shields.io/badge/DSH-0.2.1%2B-blueviolet)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/revive123456/dsh-obsidian-notes/blob/main/LICENSE)
 [![dshbase 实测可装](https://dshbase.com/badges/dsh-obsidian-notes.svg)](https://dshbase.com/zh/plugins/dsh-obsidian-notes/)
-[![GitHub stars](https://img.shields.io/github/stars/revive123456/dsh-obsidian-notes?style=flat)](https://github.com/revive123456/dsh-obsidian-notes/stargazers)
-
-[English](https://github.com/revive123456/dsh-obsidian-notes/blob/main/README.md) | 中文
 
 ---
 
@@ -36,15 +38,15 @@
 
 换掉包、刷新页面就能用上新界面能力：客户端会先问 host 支持哪些能力（`/obsidian/root` → `features`），如果运行中的 host 还是旧版，就用**已有接口在浏览器里自建**需要的数据，而不是弹「版本不匹配」错误。比如关系图谱在旧 host 上会回退成用旧的 tree/note 接口遍历 vault 构建——不用重启、也不会看到报错。想要更快的 host 侧路径时再重启一次即可。
 
-### 1. 桌面版（npm 发布后）
+### 1. 桌面版
 
 1. 打开 **Settings → Plugins**；
 2. 搜索 **`dsh-obsidian-notes`** 并安装；
 3. 重启 DeepSeek Harness。
 
-> 这条路径要求 npm 上已有该包。搜不到时用下面两种方式。
+> 包已发布在 npm 上。搜不到时用下面两种方式。
 
-### 2. CLI（npm 发布后）
+### 2. CLI
 
 ```bash
 npm i -g pnpm                                   # `dsh plugin` 会转发给 pnpm
@@ -53,7 +55,7 @@ dsh plugin --profile web add dsh-obsidian-notes
 dsh web
 ```
 
-### 3. 从源码安装（npm 发布前也能用）
+### 3. 从源码安装
 
 ```bash
 git clone https://github.com/revive123456/dsh-obsidian-notes.git
